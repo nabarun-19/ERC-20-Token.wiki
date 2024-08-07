@@ -1,0 +1,3 @@
+Welcome to the ERC-20-Token wiki!
+Your Friendly neighbourhood devloper is here , from 2023 like spidy i also bitten by a spider but this spider is not like that one its called An eyeopening phnemenon that gives me thought and eye to this Socitey in a  prospective from that day  i search for my powers and constatly harnessing...................................
+I also Encourage you to find you goals and find youe strength i publish this contract to motivate you that no one is powerless
